@@ -1,71 +1,74 @@
-.card{
-    border-style: solid;
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+/* Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+    background-color: #0a0a0a;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: burlywood;
+}
+
+/* Profile card */
+
+.card {
+    border: 1px solid black;
     border-radius: 40px;
     text-align: center;
-    border-color: black;
-    border-width: 1px;
     overflow: hidden;
     width: 350px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 100px;
-
-
-
-
+    max-width: 90%;
+    margin: auto;
+    background-color: white;
+    padding-bottom: 15px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    
 }
-.card:hover
-{
+
+.card:hover {
     transform: translateY(-10px);
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
 }
-.p1:hover{
-    color: crimson;
-    
-}
-.card img
-{
+
+.card img {
     width: 100%;
-    
 }
-.card button{
-    margin: 3px;
-    margin-right: auto;
-    margin-bottom: 5px;
-    border-radius: 15px;
+
+.card p:hover {
+    color: crimson;
+}
+
+.card button {
+    margin: 5px;
+    border-radius: 20px;
     width: 70%;
     height: 40px;
-    color: rgb(0, 0, 0);
-    background-color: rgb(191, 194, 195);
-    border-width: 1px;
-
-
-}
-.card button:hover{ 
-    background-color: rgb(233, 194, 111);
     color: black;
-    border-width: 1px;
-
-
-}
-    
-
-
-}
-.card img{
-    width: 100%;
+    background-color: rgb(191, 194, 195);
+    border: 1px solid black;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
-.card button{
-     border-radius:  20px;
-     width: 200px;
-     height: 50px;
-     margin: 5px;
-     cursor: pointer;
-
-}
-.card button:hover{
+.card button:hover {
     background-color: burlywood;
 }
